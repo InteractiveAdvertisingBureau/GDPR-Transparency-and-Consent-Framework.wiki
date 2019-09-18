@@ -1,4 +1,4 @@
-## Common Questions - Do I need to read the TCF Policy?
+## Do I need to read the TCF Policy?
 Yes, the technical specifications for the TC String and CMP API were developed to support policies outlined in the Transparency and Consent Framework (TCF) Policies for version 2. Implementing the technology requires adherence to these policies.
 
 If you have not yet read tech specs or policy, you can access these documents here: 
