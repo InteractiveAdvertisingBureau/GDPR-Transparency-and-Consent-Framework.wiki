@@ -1,0 +1,2 @@
+### The Global Vendor List (GVL)
+Publishers should ask their partners (advertising vendors, DMPs, analytics vendors, etc.) to register on the Global Vendor List (GVL), if not already registered. The Global Vendor List is maintained with current registered vendors [here](https://vendorlist.consensu.org/v2/vendorlist.json). 
