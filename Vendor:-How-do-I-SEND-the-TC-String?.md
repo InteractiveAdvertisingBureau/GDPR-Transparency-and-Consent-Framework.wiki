@@ -1,0 +1,2 @@
+### How do I SEND the TC string?
+For any server side call, if using openRTB, the consent payload should be sent accordingly to the openRTB specs. For any client side call, once the consent payload has been obtained leveraging the CMP, you should pass it in the ad call using the URL-passing macro solution detailed in documentation for the TC String.
